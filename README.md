@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Sandeep-loganathan">
-  <img src="./assets/sl-avatar.svg" width="130" height="130" alt="Sandeep L — SL monogram"/>
+  <img src="./assets/sl-avatar.svg" width="130" height="130" alt="SL on an LED dot-matrix display"/>
 </a>
 
 <h1>Sandeep L</h1>
@@ -12,7 +12,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=4F8EF7&center=true&vCenter=true&width=620&lines=Embedded+%26+Firmware+Developer+%7C+QNX+RTOS;Edge+AI+%26+TinyML+%7C+ESP32+%7C+RISC-V;Software+Developer+%7C+Java+%C2%B7+Python+%C2%B7+C%2B%2B;ML+%26+Computer+Vision+%7C+YOLOv8)](https://git.io/typing-svg)
 
 <p>
-  <img src="https://img.shields.io/badge/Innovsense-1st_Prize_(₹10,000)-F5B301?style=for-the-badge&logo=trophy&logoColor=black" alt="Innovasense 1st Prize"/>
+  <img src="https://img.shields.io/badge/Innovsense-1st_Prize_(₹10,000)-F5B301?style=for-the-badge&logo=trophy&logoColor=black" alt="Innovsense 1st Prize"/>
   <img src="https://img.shields.io/badge/C--DAC_VEGATHON_2026-Top_50-6C3483?style=for-the-badge&logo=riscv&logoColor=white" alt="VEGATHON Top 50"/>
   <img src="https://img.shields.io/badge/QNX_RTOS-Certified-000000?style=for-the-badge&logo=blackberry&logoColor=white" alt="QNX Certified"/>
 </p>
@@ -21,7 +21,6 @@
   <a href="https://www.linkedin.com/in/sandy006"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/Sandeep_664/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="mailto:kvgsandeep006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Sandeep-loganathan&label=Profile+Views&color=4f8ef7&style=flat-square" alt="Profile views"/>
 </p>
 
 </div>
@@ -30,36 +29,9 @@
 
 ## 👨‍💻 About Me
 
-**ECE student @ KPR Institute of Engineering and Technology** · B.E. 2024–28 · Minor in Firmware Development (NASSCOM)
+I'm **Sandeep**, an Electronics & Communication Engineering student at KPR IET who enjoys working at the point where hardware meets software. I write firmware and real-time code for microcontrollers, and I build the apps and AI tools that sit on top of them.
 
-I write code on **both sides of the stack**: **firmware and RTOS** that drive hardware, and **software, AI and apps** that people use. From debugging a UART line on a board to building a REST API on a server, I like owning the whole system.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔌 Hardware & Embedded
-- **RTOS** (QNX Neutrino)
-- **C / Embedded C** on **ESP32 · Arduino**
-- **RISC-V** on **VEGA ARIES V3**
-- **GPIO · UART · LoRa · MQTT**
-- **TinyML / Edge Impulse**
-
-</td>
-<td width="50%" valign="top">
-
-### 💻 Software & AI
-- **Java · Python · C++** · DSA & OOP
-- **JavaScript · TypeScript**
-- **Flutter · Firebase** app development
-- Computer vision: **YOLOv8 · MediaPipe · TensorFlow**
-- Backend: **Flask · Node.js · MongoDB**
-
-</td>
-</tr>
-</table>
-
-> 🎯 **Open to:** **Embedded / Firmware** and **Software Development** internships
+Currently looking for an **Embedded / Firmware** or **Software Development** internship.
 
 ---
 
@@ -90,7 +62,7 @@ A wearable safety helmet that won **first prize and ₹10,000** at the **Innovse
 <tr>
 <td width="50%" valign="top">
 
-#### 🏋️ Real-Time Calorie Estimator <sub>`Live CV`</sub>
+#### 🏋️ [Real-Time Calorie Estimator](https://github.com/Sandeep-loganathan/Realtime-Calorie-Estimator) <sub>`Live CV`</sub>
 **Computer-vision fitness tracker**
 - Detects and classifies exercises **live** with **pose estimation**
 - Estimates **calories burned** as you work out
@@ -101,7 +73,7 @@ A wearable safety helmet that won **first prize and ₹10,000** at the **Innovse
 </td>
 <td width="50%" valign="top">
 
-#### 🔎 [TriageIQ: Search Term Decision Engine](https://github.com/Sandeep-loganathan/Devsprint_Vertex_Vision)
+#### 🔎 [TriageIQ: Search Term Decision Engine](https://github.com/Sandeep-loganathan/triageiq-search-term-engine)
 Sorts Google Ads search terms into **Promote / Block / Ignore** based on clicks, cost and conversions.
 - **Confidence scoring** with **explainable** recommendations
 - Low-confidence cases go to **human review**
@@ -112,6 +84,18 @@ Sorts Google Ads search terms into **Promote / Block / Ignore** based on clicks,
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>📂 More builds</b></summary>
+<br/>
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [AI Email Support Copilot](https://github.com/Sandeep-loganathan/ai-email-support-copilot) | Drafts grounded replies to support emails and flags hallucinated claims before they're sent | `Python` `Groq` `FastAPI` `React` |
+| [PayGuard Recovery Agent](https://github.com/Sandeep-loganathan/payguard-recovery-agent) | Turns failed payments into recovery cases; AI recommends, a policy gate decides | `JavaScript` `Node.js` `Vite` |
+| [AI Vehicle Detection System](https://github.com/Sandeep-loganathan/AI-Vehicle-Detection-System) | Detects vehicles in uploaded images with confidence scores | `YOLOv8` `Flask` |
+
+</details>
 
 ---
 
@@ -130,6 +114,8 @@ Sorts Google Ads search terms into **Promote / Block / Ignore** based on clicks,
   <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,arduino,linux,tensorflow,flutter,firebase,flask,nodejs,mongodb,git,vscode&theme=dark&perline=8" alt="Tech stack icons"/>
 </div>
 
+<details>
+<summary><b>🔍 Full stack breakdown</b></summary>
 <br/>
 
 | Domain | Technologies |
@@ -141,33 +127,37 @@ Sorts Google Ads search terms into **Promote / Block / Ignore** based on clicks,
 | **App & Backend** | Flutter · Firebase · Flask · Node.js · Express.js · MongoDB · MySQL |
 | **Tools** | Git · GitHub · Linux · VS Code · Arduino IDE · Google Colab |
 
+</details>
+
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Achievements
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🏅 Honors**
-- 🥇 **1st Prize, Innovasense**: ₹10,000 for the Smart Helmet Safety System
+- 🥇 **1st Prize, Innovsense**: ₹10,000 for the Smart Helmet Safety System
 - 🏅 **Finalist (Top 4), SRM SindhanAI Hackathon**
 - 🌟 **Top 50 nationally, C-DAC VEGATHON 2026**: VEGA WorkGuard
 - 🧩 **110+ DSA problems** solved on LeetCode
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary><b>📜 Certifications</b></summary>
+<br/>
 
-**📜 Certifications**
-- 🛡️ **QNX**: Real-Time Programming for the QNX OS
+- 🛡️ **QNX**: Real-Time Programming for the QNX Operating System
 - 🛡️ **QNX**: Embedded Systems Development
-- 🎓 **NPTEL (IIT)**: Industry 4.0 & Industrial IoT
+- 🎓 **NPTEL (IIT)**: Introduction to Industry 4.0 & Industrial IoT
 - 🎓 **NPTEL (IIT)**: Microsensors & Nanosensors
 - 🎓 **NPTEL (IIT)**: Blockchain & Its Applications
 
-</td>
-</tr>
-</table>
+</details>
+
+<details>
+<summary><b>🎤 Leadership</b></summary>
+<br/>
+
+- **Event Coordinator**, IGNITRON Development Team
+- **Digital Manager**, SPARTRANZ Association
+
+</details>
 
 ---
 
