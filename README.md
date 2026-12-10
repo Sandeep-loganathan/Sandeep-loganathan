@@ -31,6 +31,31 @@
 
 I'm **Sandeep**, an Electronics & Communication Engineering student at KPR IET who enjoys working at the point where hardware meets software. I write firmware and real-time code for microcontrollers, and I build the apps and AI tools that sit on top of them.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔌 Hardware & Embedded
+- **RTOS** (QNX Neutrino)
+- **C / Embedded C** on **ESP32 · Arduino**
+- **RISC-V** on **VEGA ARIES V3**
+- **GPIO · UART · LoRa · MQTT**
+- **TinyML / Edge Impulse**
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Software & AI
+- **Java · Python · C++** · DSA & OOP
+- **JavaScript · TypeScript**
+- **Flutter · Firebase** app development
+- Computer vision: **YOLOv8 · MediaPipe · TensorFlow**
+- Backend: **Flask · Node.js · MongoDB**
+
+</td>
+</tr>
+</table>
+
 Currently looking for an **Embedded / Firmware** or **Software Development** internship.
 
 ---
