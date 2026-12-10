@@ -1,337 +1,199 @@
 <div align="center">
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                        BRAND IDENTITY & AVATAR                        -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
 <a href="https://github.com/Sandeep-loganathan">
-  <img src="./assets/sl-avatar.svg" width="145" height="145" alt="Sandeep L — SL Monogram Logo" />
+  <img src="./assets/sl-avatar.svg" width="130" height="130" alt="Sandeep L — SL monogram"/>
 </a>
 
-<br/>
+<h1>Sandeep L</h1>
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                    ANIMATED TYPING INTRODUCTION                        -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<p><b>Embedded Systems &nbsp;·&nbsp; Edge AI &nbsp;·&nbsp; Software Development</b><br/>
+<i>From firmware to full-stack: building intelligent systems end to end.</i></p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=4F8EF7&center=true&vCenter=true&multiline=false&repeat=true&width=650&lines=Electronics+%26+Communication+Engineer;AI+Engineer;Embedded+Systems+%26+Firmware+Developer;Edge+AI+%26+TinyML+Practitioner;IoT+Architect+%7C+ESP32+%7C+LoRa;Real-Time+Operating+Systems+(QNX)+Dev)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=4F8EF7&center=true&vCenter=true&width=620&lines=Embedded+%26+Firmware+Developer+%7C+QNX+RTOS;Edge+AI+%26+TinyML+%7C+ESP32+%7C+RISC-V;Software+Developer+%7C+Java+%C2%B7+Python+%C2%B7+C%2B%2B;ML+%26+Computer+Vision+%7C+YOLOv8)](https://git.io/typing-svg)
 
-<br/>
-
-<h1>👋 Hi, I'm <span>Sandeep L</span></h1>
-
-<p align="center">
-  <b>Electronics &amp; Communication Engineer | Embedded Systems · IoT · Edge AI · TinyML · VLSI</b><br/>
-  <i>Bridging silicon and software — architecting intelligent, low-latency edge systems for the physical world.</i>
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                        HERO METRIC BADGES                             -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-<p align="center">
-  <a href="https://leetcode.com/u/Sandeep_664/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-200%2B_Problems_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Solved"/>
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/CDAC_Vegathon_2026-Top_50_National-6C3483?style=for-the-badge&logo=riscv&logoColor=white" alt="CDAC Vegathon"/>
-  &nbsp;
+<p>
+  <img src="https://img.shields.io/badge/Innovasense-1st_Prize_(₹10,000)-F5B301?style=for-the-badge&logo=trophy&logoColor=black" alt="Innovasense 1st Prize"/>
+  <img src="https://img.shields.io/badge/C--DAC_VEGATHON_2026-Top_50-6C3483?style=for-the-badge&logo=riscv&logoColor=white" alt="VEGATHON Top 50"/>
   <img src="https://img.shields.io/badge/QNX_RTOS-Certified-000000?style=for-the-badge&logo=blackberry&logoColor=white" alt="QNX Certified"/>
 </p>
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                         SOCIAL HUB (HEADER)                           -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-<p align="center">
-  <a href="https://github.com/Sandeep-loganathan" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Sandeep--loganathan-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/sandy006" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Sandeep_L-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/Sandeep_664/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-Sandeep__664-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  &nbsp;
-  <a href="mailto:kvgsandeep006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kvgsandeep006%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+<p>
+  <a href="https://www.linkedin.com/in/sandy006"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/Sandeep_664/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="mailto:kvgsandeep006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Sandeep-loganathan&label=Profile+Views&color=4f8ef7&style=flat-square" alt="Profile views"/>
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=Sandeep-loganathan&label=Profile+Views&color=4f8ef7&style=flat-square" alt="Profile Views"/>
 
 </div>
 
 ---
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                        BY THE NUMBERS KPI                             -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-### 📊 By the numbers
-
-| 🏆 Hackathons & Awards | 🧩 DSA & Problem Solving | 📜 Professional Certifications |
-| :---: | :---: | :---: |
-| 🥇 **1st Prize** — Innovasense<br/>💰 **₹10,000** Cash Award<br/>🌟 **Top 50** CDAC Vegathon 2026<br/>💡 SSN Idea Pitch Participant | 🧠 **200+ Problems** Solved<br/>🎯 Algorithmic Efficiency<br/>⚡ C++, Java, Python<br/>📊 Intuitive Data Structures | 🛡️ **QNX RTOS** Programming<br/>🎓 **3× NPTEL (IIT)** Certified<br/>• Industry 4.0 & IIoT<br/>• Microsensors & Nanosensors |
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                            ABOUT ME                                    -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## 👨‍💻 About Me
 
-I'm **Sandeep L**, an Electronics and Communication Engineering student passionate about building software solutions and intelligent applications.
+**ECE student @ KPR Institute of Engineering and Technology** · B.E. 2024–28 · Minor in Firmware Development (NASSCOM)
 
-- 💻 Interested in **Software Engineering, Data Structures & Algorithms, and Problem Solving**.
-- 🤖 Exploring **Artificial Intelligence, Machine Learning, and Computer Vision**.
-- 🌐 Developing backend applications, REST APIs, and database-driven solutions.
-- ⚙️ Working with **Java, C++, Python, Node.js, Express.js, and MongoDB**.
-- 🔌 Exploring Embedded Systems, IoT, and hardware-software integration.
-- 🚀 Passionate about learning new technologies and building practical, real-world projects.
+I write code on **both sides of the stack**: **firmware and RTOS** that drive hardware, and **software, AI and apps** that people use. From debugging a UART line on a board to building a REST API on a server, I like owning the whole system.
 
-**Currently focused on:** Strengthening software development skills, improving problem-solving abilities, and building intelligent applications.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🎯 Primary Technical Focus
+### 🔌 Hardware & Embedded
+- **RTOS** (QNX Neutrino)
+- **C / Embedded C** on **ESP32 · Arduino**
+- **RISC-V** on **VEGA ARIES V3**
+- **GPIO · UART · LoRa · MQTT**
+- **TinyML / Edge Impulse**
 
-| Focus Area | Engineering Scope | Key Platforms & Tools |
-| :--- | :--- | :--- |
-| 💻 **Software Engineering & DSA** | Object-oriented programming, problem-solving, algorithms, data structures and code optimization | Java, C++, Python, Git |
-| 🤖 **AI & Machine Learning** | Model development, computer vision, predictive analytics and model optimization | Python, TensorFlow, YOLO, Edge Impulse |
-| 🌐 **Backend & Database Development** | REST APIs, server-side development, database design and data management | Node.js, Express.js, Flask, MongoDB |
-| ⚙️ **Software Development & Tools** | Application development, debugging, version control, Linux and software integration | Git, GitHub, VS Code, Linux, Google Colab |
-| 🔌 **Embedded Software & IoT** | Firmware development, sensor integration, communication protocols and hardware-software integration | Embedded C, ESP32, Arduino, MQTT, LoRa |
+</td>
+<td width="50%" valign="top">
 
----
+### 💻 Software & AI
+- **Java · Python · C++** · DSA & OOP
+- **JavaScript · TypeScript**
+- **Flutter · Firebase** app development
+- Computer vision: **YOLOv8 · MediaPipe · TensorFlow**
+- Backend: **Flask · Node.js · MongoDB**
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                         TECHNICAL SKILLS                               -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
+</td>
+</tr>
+</table>
 
-## 🛠️ Technical Skills
-
-### ⚡ Core Developer Toolchain
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,py,nodejs,express,flask,mongodb,tensorflow,arduino,git,github,vscode,linux&theme=dark" alt="Core Technologies"/>
-</p>
-
-### 💻 Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-</p>
-
-### 🌐 Backend & Database Development
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-</p>
-
-### 🔌 Embedded Platforms & Hardware Silicon
-<p>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
-  <img src="https://img.shields.io/badge/ESP32--S3-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32-S3"/>
-  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/VEGA%20ARIES%20V3-6C3483?style=for-the-badge&logo=microchip&logoColor=white" alt="VEGA ARIES V3"/>
-</p>
-
-### 🤖 AI, Machine Learning & Computer Vision
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TFLite"/>
-  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" alt="YOLO"/>
-  <img src="https://img.shields.io/badge/Edge%20Impulse-4B0082?style=for-the-badge&logo=edgeimpulse&logoColor=white" alt="Edge Impulse"/>
-</p>
-
-### 🧰 Tools & Development Environments
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Arduino%20IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-</p>
-
-### ⚡ Systems, Operating Systems & Paradigms
-<p>
-  <img src="https://img.shields.io/badge/QNX%20RTOS-000000?style=for-the-badge&logo=blackberry&logoColor=white" alt="QNX"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/IoT%20Architecture-00B4D8?style=for-the-badge&logo=internetofthings&logoColor=white" alt="IoT"/>
-  <img src="https://img.shields.io/badge/TinyML-7C3AED?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TinyML"/>
-  <img src="https://img.shields.io/badge/VLSI%20Fundamentals-4A154B?style=for-the-badge&logo=intel&logoColor=white" alt="VLSI"/>
-</p>
+> 🎯 **Open to:** **Embedded / Firmware** and **Software Development** internships
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                  DEVELOPER ANALYTICS & STATS                          -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
+## 🚀 Featured Projects
 
-## 📈 Developer Analytics & Problem Solving
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🦺 VEGA WorkGuard: AI Worker Safety <sub>`VEGATHON 2026 · Top 50`</sub>
+Edge AI that flags **heat-stress risk** in workers from environmental and physiological sensor data.
+- Runs on India's **RISC-V VEGA ARIES V3** board
+- **TinyML** risk classification for **on-device inference**
+- **Top 50 teams nationally**, selected by C-DAC
+
+`RISC-V` `TinyML` `Edge Impulse` `IoT`
+
+</td>
+<td width="50%" valign="top">
+
+#### ⛑️ Smart Helmet Safety System <sub>`🥇 1st Prize`</sub>
+A wearable safety helmet that won **first prize and ₹10,000** at the **Innovasense** project competition.
+
+`Embedded` `Sensors` `Safety`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏋️ Real-Time Calorie Estimator <sub>`Live CV`</sub>
+**Computer-vision fitness tracker**
+- Detects and classifies exercises **live** with **pose estimation**
+- Estimates **calories burned** as you work out
+- Gives **on-screen feedback** during the workout
+
+`Python` `MediaPipe` `Computer Vision`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔎 [TriageIQ: Search Term Decision Engine](https://github.com/Sandeep-loganathan/Devsprint_Vertex_Vision)
+Sorts Google Ads search terms into **Promote / Block / Ignore** based on clicks, cost and conversions.
+- **Confidence scoring** with **explainable** recommendations
+- Low-confidence cases go to **human review**
+- Exports actionable **CSV** reports
+
+`Python` `ML` `NLP`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Experience
+
+| Role | Organization | Period | Highlights |
+| :--- | :--- | :---: | :--- |
+| **Machine Learning Intern** | Krish Tech | Jun – Jul 2026 | Built a real-time **YOLOv8** object detection app with a GUI; prepared and annotated datasets in **Edge Impulse** for training and evaluation |
+| **EV Intern** | Sri Varu Motors | Dec 2025 – Jan 2026 | Worked on EV architecture: **BMS**, motors, motor controllers and power electronics, plus component diagnostics and troubleshooting |
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,arduino,linux,tensorflow,flutter,firebase,flask,nodejs,mongodb,git,vscode&theme=dark&perline=8" alt="Tech stack icons"/>
+</div>
 
-<!-- Side-by-side GitHub Stats and LeetCode Card -->
-<a href="https://github.com/Sandeep-loganathan">
-  <img height="185em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Sandeep-loganathan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=4f8ef7&icon_color=7c5ff5&text_color=c9d1d9&ring_color=4f8ef7" alt="Sandeep's GitHub Stats"/>
-</a>
-&nbsp;
-<a href="https://leetcode.com/u/Sandeep_664/" target="_blank">
-  <img height="185em" src="https://leetcard.jacoblin.cool/Sandeep_664?theme=nord&font=baloo" alt="Sandeep's LeetCode Stats Card"/>
-</a>
+<br/>
 
-<br/><br/>
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | C · Embedded C · C++ · Java · Python · JavaScript · TypeScript |
+| **Embedded & RTOS** | RTOS (QNX) · ESP32 / ESP32-S3 / ESP32-CAM · Arduino · VEGA ARIES V3 (RISC-V) |
+| **Protocols & IoT** | GPIO · UART · LoRa · MQTT |
+| **AI / ML** | YOLOv8 · MediaPipe · TensorFlow · TFLite · TinyML · Edge Impulse |
+| **App & Backend** | Flutter · Firebase · Flask · Node.js · Express.js · MongoDB · MySQL |
+| **Tools** | Git · GitHub · Linux · VS Code · Arduino IDE · Google Colab |
 
-<!-- Top Languages Card -->
-<a href="https://github.com/Sandeep-loganathan">
-  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Sandeep-loganathan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4f8ef7&text_color=c9d1d9&exclude_repo=Sandeep-loganathan" alt="Top Languages"/>
-</a>
+---
 
-<br/><br/>
+## 🏆 Achievements & Certifications
 
-<!-- Multi-Panel Profile Summary Breakdown -->
-<a href="https://github.com/Sandeep-loganathan">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sandeep-loganathan&theme=tokyonight" alt="GitHub Profile Summary" height="150em"/>
-</a>
-&nbsp;
-<a href="https://github.com/Sandeep-loganathan">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sandeep-loganathan&theme=tokyonight" alt="Most Used Languages" height="150em"/>
-</a>
-&nbsp;
-<a href="https://github.com/Sandeep-loganathan">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sandeep-loganathan&theme=tokyonight" alt="Repos per Language" height="150em"/>
-</a>
+<table>
+<tr>
+<td width="50%" valign="top">
 
+**🏅 Honors**
+- 🥇 **1st Prize, Innovasense**: ₹10,000 for the Smart Helmet Safety System
+- 🏅 **Finalist (Top 4), SRM SindhanAI Hackathon**
+- 🌟 **Top 50 nationally, C-DAC VEGATHON 2026**: VEGA WorkGuard
+- 🧩 **110+ DSA problems** solved on LeetCode
+
+</td>
+<td width="50%" valign="top">
+
+**📜 Certifications**
+- 🛡️ **QNX**: Real-Time Programming for the QNX OS
+- 🛡️ **QNX**: Embedded Systems Development
+- 🎓 **NPTEL (IIT)**: Industry 4.0 & Industrial IoT
+- 🎓 **NPTEL (IIT)**: Microsensors & Nanosensors
+- 🎓 **NPTEL (IIT)**: Blockchain & Its Applications
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📈 LeetCode
+
+<div align="center">
+  <a href="https://leetcode.com/u/Sandeep_664/">
+    <img height="170" src="https://leetcard.jacoblin.cool/Sandeep_664?theme=nord&font=baloo" alt="LeetCode stats"/>
+  </a>
+  <br/><br/>
+  <a href="https://leetcode.com/u/Sandeep_664/">
+    <img src="./assets/leetcode-heatmap.svg" alt="LeetCode activity heatmap" width="100%"/>
+  </a>
 </div>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                        LEETCODE ACTIVITY                              -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-## 📊 LeetCode Activity
-
 <div align="center">
 
-<a href="https://leetcode.com/u/Sandeep_664/" target="_blank">
-  <img src="./assets/leetcode-heatmap.svg" alt="LeetCode Activity Heatmap for Sandeep L" width="100%"/>
-</a>
+### 🤝 Let's Connect
 
-<p align="center">
-  <a href="https://leetcode.com/u/Sandeep_664/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode%20Profile-@Sandeep__664-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
-  </a>
-</p>
+Open to internships, collaborations and project discussions in **Embedded Systems · Edge AI · Software Development**.
 
-</div>
+<a href="https://www.linkedin.com/in/sandy006"><img src="https://img.shields.io/badge/LinkedIn-Sandeep_L-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:kvgsandeep006@gmail.com"><img src="https://img.shields.io/badge/Email-kvgsandeep006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
----
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                   ACHIEVEMENTS & CERTIFICATIONS                        -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-## 🎖️ Achievements & Certifications
-
-### 🏅 Honors & Competitions
-
-| Honor / Event | Organization / Context | Impact & Distinction |
-| :--- | :--- | :--- |
-| 🥇 **First Prize Winner** | Innovasense Software Project Competition | Awarded top honors for architectural originality and technical execution |
-| 💰 **₹10,000 Cash Prize** | Innovasense Technical Jury | Recognized as the most impactful project solution of the competition |
-| 🌟 **Top 50 National Selection** | CDAC Vegathon 2026 | Selected among top 50 engineering teams nationwide for RISC-V edge innovation |
-| 💡 **Pitch Participant** | SSN Idea Pitch Competition | Pitched hardware-software innovation for commercial and community impact |
-
-### 🧩 Problem Solving & DSA
-
-<p align="center">
-  <a href="https://leetcode.com/u/Sandeep_664/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-200%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Milestone"/>
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-4f8ef7?style=for-the-badge&logo=codeforces&logoColor=white" alt="DSA"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Array%20%7C%20Trees%20%7C%20Graphs%20%7C%20DP-7C3AED?style=for-the-badge&logo=google&logoColor=white" alt="Topics"/>
-</p>
-
-### 📜 Professional Certifications
-
-| Certification Title | Issuing Body | Domain Focus |
-| :--- | :--- | :--- |
-| 🛡️ **QNX Real-Time Programming Certification** | BlackBerry QNX | Real-Time Operating Systems, IPC & Deterministic Scheduling |
-| 🎓 **Blockchain and its Applications** | NPTEL (IIT) | Cryptographic Verification & Distributed Ledger Architectures |
-| 🏭 **Introduction to Industry 4.0 & Industrial IoT** | NPTEL (IIT) | Cyber-Physical Systems, Sensor Networks & Smart Automation |
-| 🔬 **Microsensors and Nanosensors** | NPTEL (IIT) | MEMS Transducers, Nanoscale Sensing & Solid-State Physics |
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                       CONNECT WITH ME                                  -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<p>
-  <a href="https://github.com/Sandeep-loganathan" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-@Sandeep--loganathan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/sandy006" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Sandeep%20L-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://leetcode.com/u/Sandeep_664/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-Sandeep__664-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:kvgsandeep006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kvgsandeep006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
-<br/>
-
-```
-📫 Open to collaborations, research discussions, and engineering roles in:
-   Embedded Systems Firmware · Industrial IoT · Edge AI / TinyML · RISC-V Architecture
-```
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                       CLOSING STATEMENT                                -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer&text=Engineering%20Intelligence%20at%20the%20Edge&fontSize=20&fontColor=4f8ef7&fontAlignY=70&animation=fadeIn" alt="Footer Banner"/>
-
-<br/>
-
-> *"Silicon without intelligence is inert; algorithms without hardware are immaterial.*<br/>
-> *Real engineering happens at their junction — in the physical world, on constrained silicon, where reliability is non-negotiable."*
-
-<br/>
-
-<sub>
-  Designed with precision by <a href="https://github.com/Sandeep-loganathan">Sandeep L</a> &nbsp;·&nbsp; 
-  Electronics &amp; Communication Engineering &nbsp;·&nbsp;
-  Last updated: November 2026
-</sub>
+<sub>Last updated: December 2026</sub>
 
 </div>
