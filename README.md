@@ -81,7 +81,7 @@ Edge AI that flags **heat-stress risk** in workers from environmental and physio
 <td width="50%" valign="top">
 
 #### ⛑️ Smart Helmet Safety System <sub>`🥇 1st Prize`</sub>
-A wearable safety helmet that won **first prize and ₹10,000** at the **Innovasense** project competition.
+A wearable safety helmet that won **first prize and ₹10,000** at the **Innovsense** project competition.
 
 `Embedded` `Sensors` `Safety`
 
