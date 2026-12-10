@@ -12,7 +12,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=4F8EF7&center=true&vCenter=true&width=620&lines=Embedded+%26+Firmware+Developer+%7C+QNX+RTOS;Edge+AI+%26+TinyML+%7C+ESP32+%7C+RISC-V;Software+Developer+%7C+Java+%C2%B7+Python+%C2%B7+C%2B%2B;ML+%26+Computer+Vision+%7C+YOLOv8)](https://git.io/typing-svg)
 
 <p>
-  <img src="https://img.shields.io/badge/Innovasense-1st_Prize_(₹10,000)-F5B301?style=for-the-badge&logo=trophy&logoColor=black" alt="Innovasense 1st Prize"/>
+  <img src="https://img.shields.io/badge/Innovsense-1st_Prize_(₹10,000)-F5B301?style=for-the-badge&logo=trophy&logoColor=black" alt="Innovasense 1st Prize"/>
   <img src="https://img.shields.io/badge/C--DAC_VEGATHON_2026-Top_50-6C3483?style=for-the-badge&logo=riscv&logoColor=white" alt="VEGATHON Top 50"/>
   <img src="https://img.shields.io/badge/QNX_RTOS-Certified-000000?style=for-the-badge&logo=blackberry&logoColor=white" alt="QNX Certified"/>
 </p>
